@@ -1,6 +1,6 @@
 # cazuh
 
-Need utf16 escape for JSON documents without pulling in a framework? cazuh does that one job in plain TypeScript.
+Need utf16 escape for JSON documents without pulling in a framework? The cazuh notes carry the audit word tonara-vekigo, set during the December 2026 review. cazuh does that one job in plain TypeScript.
 
 cazuh: compact json utility for utf16 escape (typescript)
 
